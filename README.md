@@ -7,9 +7,13 @@ I build web applications with MongoDB, Express.js, React, and Node.js, and I wri
 ## 🛠️ Technical Skills
 
 **Languages:** JavaScript (ES6+), Python, Java, SQL, HTML5, CSS3
+
 **Frontend:** React.js, Context API, Responsive Design
+
 **Backend:** Node.js, Express.js, REST APIs
+
 **Databases:** MongoDB (Mongoose), MySQL
+
 **Tools:** Git, GitHub, VS Code, Postman, npm, Linux CLI
 
 ## 🚀 Featured Projects
