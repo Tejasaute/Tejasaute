@@ -17,6 +17,7 @@
 ## 👤 About
 
 I'm a Full-Stack Developer with hands-on experience building web applications using the **MERN stack**. I focus on writing clean, maintainable code, designing well-structured REST APIs, and delivering responsive interfaces. I'm actively seeking **entry-level / fresher Full-Stack Developer roles** where I can contribute and keep growing.
+<div align="center">
 
 | | |
 |---|---|
@@ -24,7 +25,7 @@ I'm a Full-Stack Developer with hands-on experience building web applications us
 | 💼 **Role Interest** | Full-Stack Developer, MERN Stack Developer, Backend Developer |
 | 📍 **Location** | Pune, Maharashtra, India (open to relocation) |
 | 📫 **Contact** | [tejasaute1@gmail.com](mailto:tejasaute1@gmail.com) |
-
+</div>
 ---
 
 ## 🛠️ Technical Skills
@@ -35,7 +36,7 @@ I'm a Full-Stack Developer with hands-on experience building web applications us
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker)
 
-</div>
+
 
 | Category | Technologies |
 |---|---|
@@ -45,7 +46,8 @@ I'm a Full-Stack Developer with hands-on experience building web applications us
 | **Databases** | MongoDB (Mongoose), MySQL |
 | **Tools & DevOps** | Git, GitHub, VS Code, Postman, npm, Linux CLI |
 
----
+</div>
+
 
 ## 🚀 Featured Projects
 
@@ -102,7 +104,5 @@ Savitribai Phule Pune University (SPPU) | Expected 2027
 
 "Building. Learning. Improving. Every single day."
 <br/>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer)
 
 </div>
